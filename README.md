@@ -69,3 +69,6 @@ proyecto-zomato/
 ├── README.md
 ├── zomato_limpio_final.csv
 └── Untitled0.ipynb
+## Estado del proyecto
+
+Proyecto desarrollado con notebook analítico, dashboard interactivo, documentación y dataset procesado.
